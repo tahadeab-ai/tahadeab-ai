@@ -5,7 +5,7 @@
 **IT Student & AI Engineer**  
 LLMs & Fine-Tuning (GRPO/RLVR · QLoRA · GGUF) · AI Agents & MCP · Vision-Language Models · On-Device Edge AI · Full-Stack AI Systems
 
-Final-year Information Technology student at Thamar University — building reproducible, local-first AI models, agent evaluation harnesses, and edge systems (**5,855+ downloads on Hugging Face**).
+Final-year Information Technology student at Thamar University — building reproducible, local-first AI models, agent evaluation harnesses, and edge systems (**5,945+ downloads on Hugging Face** as of Dec 2026).
 
 <p>
   <a href="https://huggingface.co/tahadhiab">
@@ -28,7 +28,7 @@ Final-year Information Technology student at Thamar University — building repr
 
 ### Start Here (60 Seconds)
 
-1. **Arabic Reasoning LLM:** [**ara-reason-grpo**](https://github.com/tahadeab-ai/ara-reason-grpo) — Qwen3-1.7B fine-tuned via SFT + Language-Gated GRPO for Arabic mathematical reasoning (`98.6%` Arabic purity, `1.11 GB` GGUF).
+1. **Arabic Reasoning LLM:** [**ara-reason-grpo**](https://github.com/tahadeab-ai/ara-reason-grpo) — Qwen3-1.7B fine-tuned via SFT + Language-Gated GRPO for Arabic mathematical reasoning (`53.06%` math accuracy (GRPO-Only), `98.61%` Arabic purity (SFT+GRPO), `1.11 GB` GGUF).
 2. **Arabic Document VLM & SDK:** [**aradegdoc-bench**](https://github.com/tahadeab-ai/aradegdoc-bench) + [**aradockit**](https://github.com/tahadeab-ai/aradockit) ([PyPI](https://pypi.org/project/aradockit/)) — abstention-calibrated degraded Arabic document extraction benchmark & offline-first Python SDK.
 3. **Offline On-Device Android AI:** [**silent-exec**](https://github.com/tahadeab-ai/silent-exec) & [**aravision-ai**](https://github.com/tahadeab-ai/aravision-ai) — local edge agents, GGUF inference, and real-time computer vision on Android.
 
@@ -38,12 +38,12 @@ Final-year Information Technology student at Thamar University — building repr
 
 | Project | Domain | Key Highlight | Live Demo / Release |
 | :--- | :--- | :--- | :--- |
-| [**ara-reason-grpo**](https://github.com/tahadeab-ai/ara-reason-grpo) | LLM Fine-Tuning & RLVR | Qwen3-1.7B fine-tuned via SFT + Language-Gated GRPO on Arabic-GSM8K (**98.6% Arabic purity**, 1.11 GB GGUF, **1,000+ HF downloads**) | [HF Space](https://huggingface.co/spaces/tahadhiab/ara-reason-qwen3-1.7b-demo) · [HF Model](https://huggingface.co/tahadhiab/ara-reason-qwen3-1.7b-grpo) · [v1.1.0](https://github.com/tahadeab-ai/ara-reason-grpo/releases) |
-| [**aradegdoc-bench**](https://github.com/tahadeab-ai/aradegdoc-bench) | Document VLM & Benchmark | Abstention-calibrated degraded Arabic document JSON extraction benchmark & fine-tuned 2B VLM (**30.9x lower hallucination**, **1,000+ GGUF downloads**) | [HF Space](https://huggingface.co/spaces/tahadhiab/aradegdoc-demo) · [HF GGUF](https://huggingface.co/tahadhiab/aradegdoc-vlm-gguf) · [v2.1.1](https://github.com/tahadeab-ai/aradegdoc-bench/releases/tag/v2.1.1) · [AraDocKit](https://github.com/tahadeab-ai/aradockit) (`pip install aradockit` + `15.53 MiB` bilingual Android APK) · `1,407+` GGUF downloads |
-| [**mcp-eval-harness**](https://github.com/tahadeab-ai/mcp-eval-harness) | AI Agents & MCP Security | Bilingual (AR/EN), local-first evaluation framework for MCP tool calling, agent reliability, security, and regression benchmarking | [v0.1.0](https://github.com/tahadeab-ai/mcp-eval-harness/releases) |
+| [**ara-reason-grpo**](https://github.com/tahadeab-ai/ara-reason-grpo) | LLM Fine-Tuning & RLVR | Qwen3-1.7B fine-tuned via SFT + Language-Gated GRPO on Arabic-GSM8K (**53.06% math accuracy** (GRPO-Only), **98.61% Arabic purity** (SFT+GRPO), 1.11 GB GGUF, **1,000+ HF downloads**) | [HF Space](https://huggingface.co/spaces/tahadhiab/ara-reason-qwen3-1.7b-demo) · [HF Model](https://huggingface.co/tahadhiab/ara-reason-qwen3-1.7b-grpo) · [v1.1.0](https://github.com/tahadeab-ai/ara-reason-grpo/releases) |
+| [**aradegdoc-bench**](https://github.com/tahadeab-ai/aradegdoc-bench) | Document VLM & Benchmark | Abstention-calibrated degraded Arabic document JSON extraction benchmark & fine-tuned 2B VLM | [HF Space](https://huggingface.co/spaces/tahadhiab/aradegdoc-demo) · [HF GGUF](https://huggingface.co/tahadhiab/aradegdoc-vlm-gguf) · [v2.1.1](https://github.com/tahadeab-ai/aradegdoc-bench/releases/tag/v2.1.1) · **30.9x lower hallucination (v2.0.1 OE)** · [AraDocKit](https://github.com/tahadeab-ai/aradockit) (`pip install aradockit` + `15.53 MiB` bilingual Android APK) · `1,407+` GGUF downloads |
+| [**mcp-eval-harness**](https://github.com/tahadeab-ai/mcp-eval-harness) | AI Agents & MCP Security | Bilingual (AR/EN), local-first evaluation framework for MCP tool calling, agent reliability, security, and regression benchmarking | [v0.2.0](https://github.com/tahadeab-ai/mcp-eval-harness/releases/tag/v0.2.0) |
 | [**silent-exec**](https://github.com/tahadeab-ai/silent-exec) | On-Device AI Agent | Offline-first Android AI agent powered by `llama.cpp` (GGUF), Accessibility/Shizuku automation, and Jetpack Compose | [Releases](https://github.com/tahadeab-ai/silent-exec/releases) |
-| [**edge-modelops-registry**](https://github.com/tahadeab-ai/edge-modelops-registry) | ModelOps & OTA Delivery | Centralized OTA model registry (GGUF, NCNN, ONNX) with SHA-256 verification and per-app JSON feeds | [model-v1.0.1](https://github.com/tahadeab-ai/edge-modelops-registry/releases) |
-| [**shelf-pulse-ai**](https://github.com/tahadeab-ai/shelf-pulse-ai) | Edge Computer Vision | Offline Android retail inventory counter using YOLO11n, NCNN (Vulkan C++17), ByteTrack-cpp, and Jetpack Compose | [v2.4.0](https://github.com/tahadeab-ai/shelf-pulse-ai/releases) |
+| [**edge-modelops-registry**](https://github.com/tahadeab-ai/edge-modelops-registry) | ModelOps & OTA Delivery | Centralized OTA model registry (GGUF, NCNN, ONNX) with SHA-256 verification and per-app JSON feeds | [model-v1.0.7](https://github.com/tahadeab-ai/edge-modelops-registry/releases/tag/model-v1.0.7) |
+| [**shelf-pulse-ai**](https://github.com/tahadeab-ai/shelf-pulse-ai) | Edge Computer Vision | Experimental offline Android retail shelf-facing counter using YOLO11n, NCNN (Vulkan C++17), ByteTrack-cpp, and Jetpack Compose | [v2.4.0](https://github.com/tahadeab-ai/shelf-pulse-ai/releases) |
 
 Additional work: [**yolo11-vision-studio**](https://github.com/tahadeab-ai/yolo11-vision-studio) (Flutter + NCNN multi-task CV) · [**ai-road-damage-detection**](https://github.com/tahadeab-ai/ai-road-damage-detection) (VeloPath RDD2022) · [**Fullstack_Chat_MCP**](https://github.com/tahadeab-ai/Fullstack_Chat_MCP) (Real-time Full-Stack MCP Chat).
 
