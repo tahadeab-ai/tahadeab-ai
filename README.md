@@ -5,7 +5,7 @@
 **IT Student & AI Engineer**  
 LLMs & Fine-Tuning (GRPO/RLVR · QLoRA · GGUF) · AI Agents & MCP · Vision-Language Models · On-Device Edge AI · Full-Stack AI Systems
 
-Final-year Information Technology student at Thamar University — building reproducible, local-first AI models, agent evaluation harnesses, and edge systems (**2,200+ downloads on Hugging Face**).
+Final-year Information Technology student at Thamar University — building reproducible, local-first AI models, agent evaluation harnesses, and edge systems (**5,855+ downloads on Hugging Face**).
 
 <p>
   <a href="https://huggingface.co/tahadhiab">
@@ -23,6 +23,14 @@ Final-year Information Technology student at Thamar University — building repr
 </p>
 
 </div>
+
+---
+
+### Start Here (60 Seconds)
+
+1. **Arabic Reasoning LLM:** [**ara-reason-grpo**](https://github.com/tahadeab-ai/ara-reason-grpo) — Qwen3-1.7B fine-tuned via SFT + Language-Gated GRPO for Arabic mathematical reasoning (`98.6%` Arabic purity, `1.11 GB` GGUF).
+2. **Arabic Document VLM & SDK:** [**aradegdoc-bench**](https://github.com/tahadeab-ai/aradegdoc-bench) + [**aradockit**](https://github.com/tahadeab-ai/aradockit) ([PyPI](https://pypi.org/project/aradockit/)) — abstention-calibrated degraded Arabic document extraction benchmark & offline-first Python SDK.
+3. **Offline On-Device Android AI:** [**silent-exec**](https://github.com/tahadeab-ai/silent-exec) & [**aravision-ai**](https://github.com/tahadeab-ai/aravision-ai) — local edge agents, GGUF inference, and real-time computer vision on Android.
 
 ---
 
@@ -46,3 +54,9 @@ Additional work: [**yolo11-vision-studio**](https://github.com/tahadeab-ai/yolo1
 - **AI Agents & Evaluation:** Model Context Protocol (MCP), Tool Calling, Agent Reliability & Security Testing, Kaggle GPU & Benchmarks
 - **Vision-Language & Edge AI:** VLMs, PaddleOCR, YOLO11, Tencent NCNN (Vulkan/NEON), ONNX, OpenCV, Android NDK (C++17), Kotlin/Compose, Flutter
 - **Full-Stack & MLOps:** Python, TypeScript/Next.js, FastAPI, Docker, Prisma, GitHub Actions CI, OTA ModelOps
+
+---
+
+### Full-Stack & Legacy Portfolio
+
+> Looking for my broader software engineering archive? Visit my original GitHub account: [**github.com/tahadeab**](https://github.com/tahadeab) — covering Web, Desktop, C#/C++/PHP, **ERPNext Arabic**, and Automation projects.
